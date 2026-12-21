@@ -1,0 +1,6 @@
+{
+  "name": "ZeroHost",
+  "description": "Plan, compare, and deploy a zero-cost self-hosted application and database with step-by-step guides and ready-to-use configuration files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

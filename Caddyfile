@@ -1,0 +1,5 @@
+# Replace with your free DuckDNS subdomain (e.g., my-panel.duckdns.org)
+your-panel.duckdns.org {
+  encode zstd gzip
+  reverse_proxy zerohost:3000
+}

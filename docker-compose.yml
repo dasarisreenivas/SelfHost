@@ -1,0 +1,16 @@
+services:
+  zerohost:
+    build: .
+    container_name: zerohost-panel
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      ZEROHOST_ADMIN_PASSWORD: ${ZEROHOST_ADMIN_PASSWORD:-}
+    volumes:
+      - zerohost_data:/app/data
+
+volumes:
+  zerohost_data:
